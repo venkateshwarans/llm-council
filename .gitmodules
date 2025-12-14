@@ -1,0 +1,3 @@
+[submodule "connector-studio-agent"]
+	path = connector-studio-agent
+	url = https://github.com/sarasanalytics-com/connector-studio-agent.git
