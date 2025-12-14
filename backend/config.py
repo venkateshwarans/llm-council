@@ -1,4 +1,4 @@
-"""Configuration for the LLM Council."""
+"""Configuration for the Connector Studio Council - a specialized LLM council for Connector Studio."""
 
 import os
 from dotenv import load_dotenv
